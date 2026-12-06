@@ -11,6 +11,9 @@
   "homepage": "https://todoapp-react-typescript.vercel.app",
   "type": "module",
   "prettier": "@born3am/prettier-config",
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
